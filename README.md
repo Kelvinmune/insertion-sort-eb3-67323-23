@@ -173,6 +173,3 @@ The program will:
 
 ---
 
-## Repository
-
-**Eb3/67323/23 – Kelvin Munene – https://github.com/kelvinmunene/insertion-sort-eb3-67323-23**
